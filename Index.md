@@ -1,0 +1,18 @@
+## Analyseren
+
+Aan het begin van het project starten we met ideegeneratie om zoveel mogelijk ideeën te verzinnen voor een realtime applicatie voor de oba site. Daarvoor maakten wij (Arexan, Jalal en ik) eerst een morfologische kaart op waarop we op een visuele manier de noodzakelijke productfunctionaliteit vast te leggen en combinaties te verkennen.
+
+![Schermafbeelding 2023-05-29 om 17 40 40](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/93928e13-11aa-4c3f-a81d-8eb9c4c547fc)
+
+## Ontwerpen
+
+
+
+## Bouwen
+
+
+## Integreren
+
+## Testen
+
+
