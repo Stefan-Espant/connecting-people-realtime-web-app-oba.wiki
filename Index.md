@@ -19,6 +19,11 @@ Zelf had ik geprobeerd met render de site te "renderen", alleen zonder resultaat
 
 ## Testen
 
+Voor het testen maakte ik gebruik van Google Pagespeed Insights. Ik wilde de prestatie diagnostiseren hoe snel de pagina geladen werd omdat er veel `javascript` in de pagina verwerkt zit. Toch scoorde de pagina op prestaties een 93.
+
+
+
+[Ga naar test resultaten](https://pagespeed.web.dev/analysis/https-oba-realtime-web-app-adaptable-app-draw/1nz7z7h8a9?form_factor=desktop)
 
 
 
