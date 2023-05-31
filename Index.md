@@ -6,11 +6,25 @@ Aan het begin van het project starten we met ideegeneratie om zoveel mogelijk id
 
 ## Ontwerpen
 
+Voor het ontwerpen heb ik schetsen gemaakt
 
 
 ## Bouwen
 
+Voor het bouwen heb ik gebruik gemaakt van `node`, `express`, `css`, `javascript` en `socket.io`.
+Ook heb ik in dit project een UI-stack gebouwd waarmee er informatie met de gebruiker word gedeeld over de status van de webapp.
+De UI-stack bestaat uit:
+* Loading state
+* Empty state
+* Error state
+* Partial state
+* Ideal state
 
+### Loading state
+
+
+### Node
+In node heb ik de draw pagina gedefineerd en 
 
 ## Integreren
 
