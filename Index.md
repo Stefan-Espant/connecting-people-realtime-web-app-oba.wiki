@@ -11,8 +11,14 @@ Aan het begin van het project starten we met ideegeneratie om zoveel mogelijk id
 ## Bouwen
 
 
+
 ## Integreren
 
+Voor het integreren heeft Jalal het mogelijk gemaakt om door middel van adaptable de site te uploaden. 
+Zelf had ik geprobeerd met render de site te "renderen", alleen zonder resultaat omdat de data uit de API niet gedefineerd werd. 
+
 ## Testen
+
+
 
 
