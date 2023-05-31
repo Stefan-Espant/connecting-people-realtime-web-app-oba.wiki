@@ -6,7 +6,11 @@ Aan het begin van het project starten we met ideegeneratie om zoveel mogelijk id
 
 # Ontwerpen
 
-Voor het ontwerpen heb ik schetsen gemaakt
+Voor het ontwerpen heb ik schetsen gemaakt voor de UI-stack. 
+Dit gaf al een duidelijker beeld hoe dit proces en concept goed naar voren kon komen.
+
+![Schermafbeelding 2023-05-29 om 17 48 40](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/8d65f54d-4ed3-4417-9dd8-5a66336f6cff)
+
 
 
 # Bouwen
@@ -205,6 +209,22 @@ Ook een stukje enhancement wordt mogelijk gemaakt waardoor de link naar de teken
 
 .link-draw {
     display: none;
+}
+```
+
+Ook heb ik met css de layout fixed aan het scherm gemaakt. Dit maakte ik door middel van `display: grid`:
+
+```css
+.draw {
+    width: 100%;
+    height: 100vh;
+    padding: var(--u-default);
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 18fr 1fr;
+    flex-direction: column;
+    grid-gap: 1.5em;
 }
 ```
 
