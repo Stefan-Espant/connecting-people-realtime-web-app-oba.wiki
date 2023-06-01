@@ -11,6 +11,22 @@ Dit gaf al een duidelijker beeld hoe dit proces en concept goed naar voren kon k
 
 ![Schermafbeelding 2023-05-29 om 17 48 40](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/8d65f54d-4ed3-4417-9dd8-5a66336f6cff)
 
+Ook had ik twee ontwerpen gemaakt voor de tekenapp. Dit keer in een tablet variant en de dekstop variant. 
+
+mobiele schets
+![Schermafbeelding 2023-06-01 om 22 19 12](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/189078fb-fdd0-4d51-9650-08dcc9811594)
+
+desktop schets
+![Schermafbeelding 2023-06-01 om 22 19 22](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/79f89671-bec9-4c6d-819f-ad24576652d5)
+
+
+
+Onder realtime zijn er veel gebruikers op hetzelfde systeem bezig. Zogeheten `subsub pattern`. Hoe laat je duidelijk aan iedereen zien wat dit concept inhoud. Daarvoor had ik een praatplaat getekend. In deze praatplaat nam ik een situatie dat een reiziger de metro pakt (subscribe), vervolgens instapt en conversaties, impulsen ontvangt en potentieel reactie daarop kan geven (publishing). Tot slot dat die de metro verlaat.
+
+![Schermafbeelding 2023-06-01 om 22 14 21](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/e41d0981-84f6-457e-9ce7-103105540edb)
+
+
+
 
 
 # Bouwen
