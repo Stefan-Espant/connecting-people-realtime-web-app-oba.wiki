@@ -13,10 +13,12 @@ Dit gaf al een duidelijker beeld hoe dit proces en concept goed naar voren kon k
 
 Ook had ik twee ontwerpen gemaakt voor de tekenapp. Dit keer in een tablet variant en de dekstop variant. 
 
-mobiele schets
+Mobiele schets
+
 ![Schermafbeelding 2023-06-01 om 22 19 12](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/189078fb-fdd0-4d51-9650-08dcc9811594)
 
-desktop schets
+Desktop schets
+
 ![Schermafbeelding 2023-06-01 om 22 19 22](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/79f89671-bec9-4c6d-819f-ad24576652d5)
 
 
