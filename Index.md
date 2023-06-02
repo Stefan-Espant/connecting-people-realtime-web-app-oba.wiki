@@ -27,6 +27,13 @@ Onder realtime zijn er veel gebruikers op hetzelfde systeem bezig. Zogeheten `pu
 
 ![Schermafbeelding 2023-06-01 om 22 14 21](https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/e41d0981-84f6-457e-9ce7-103105540edb)
 
+### Activity diagram
+
+Tot slot heb ik nog de activity diagram toegepast op mijn product. Een combinatie van een wireflow met een control flow welke code erbij komt kijken bij welke actie.
+
+<img width="556" alt="Schermafbeelding 2023-06-02 om 10 53 14" src="https://github.com/Stefan-Espant/connecting-people-realtime-web-app-oba/assets/89298385/c229d894-7f1e-4101-bffc-66c05b630991">
+
+
 # Bouwen
 
 Voor het bouwen heb ik gebruik gemaakt van `node`, `express`, `css`, `javascript` en `socket.io`.
